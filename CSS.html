@@ -1,26 +1,391 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>CSS Attributes Showcase - Table</title>
-<style>
-  body{font-family:Arial,sans-serif;margin:20px;background:#f4f4f4}
-  table{border-collapse:collapse;width:100%;max-width:950px;margin:auto;background:#fff}
-  th,td{border:1px solid #888;padding:8px;vertical-align:top}
-  th{background:#333;color:#fff}
-  tr:nth-child(even){background:#f2f2f2}
-  tr.group td{background:#dbe7ff;font-weight:bold;text-align:center}
-  code{background:#eee;padding:2px 4px}
-  .c1{font-family:'Courier New',monospace}
-  .c2{font-size:24px}
-  .c12{background:lightblue}
-  .c13{margin:15px;background:#ffe9a8;border:1px solid #888}
-  .c25{width:100px;height:35px;background:steelblue;transition:all 1s}
-  .c25:hover{width:180px;background:tomato}
-  /* ... .c3 to .c31, one class per row ... */
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Attributes Reference</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            background-color: #f9fafb;
+        }
+        h1 {
+            text-align: center;
+            color: #111827;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #fff;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+            vertical-align: top;
+        }
+        th {
+            background-color: #1f2937;
+            color: #ffffff;
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+        }
+        tr:hover {
+            background-color: #f3f4f6;
+        }
+        tr.category-row td {
+            background-color: #e5e7eb;
+            font-weight: bold;
+            color: #111827;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.05em;
+        }
+        code {
+            background-color: #f1f5f9;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: Consolas, Monaco, "Courier New", monospace;
+            font-size: 0.9em;
+            color: #0f172a;
+        }
+        .attr-name {
+            font-weight: bold;
+            color: #2563eb;
+            white-space: nowrap;
+        }
+    </style>
 </head>
 <body>
+<<<<<<< HEAD
+
+    <h1>HTML Attributes Reference</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Attribute Name</th>
+                <th>Function</th>
+                <th>Example</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Global Attributes -->
+            <tr class="category-row"><td colspan="3">Global Attributes (Can be used on any HTML element)</td></tr>
+            <tr>
+                <td class="attr-name">id</td>
+                <td>Specifies a unique identifier for an element.</td>
+                <td><code>&lt;div id="header"&gt;Title&lt;/div&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">class</td>
+                <td>Specifies one or more class names for styling with CSS or targeting with JS.</td>
+                <td><code>&lt;p class="intro highlight"&gt;Text&lt;/p&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">style</td>
+                <td>Adds inline CSS styling directly to an element.</td>
+                <td><code>&lt;p style="color: red;"&gt;Red text&lt;/p&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">title</td>
+                <td>Adds extra information about an element, usually shown as a tooltip on hover.</td>
+                <td><code>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">hidden</td>
+                <td>Hides an element from being displayed on the page.</td>
+                <td><code>&lt;p hidden&gt;This is hidden.&lt;/p&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">lang</td>
+                <td>Declares the language of the element's content.</td>
+                <td><code>&lt;html lang="en"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">dir</td>
+                <td>Specifies the text direction (left-to-right or right-to-left).</td>
+                <td><code>&lt;p dir="rtl"&gt;Right-to-left text&lt;/p&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">tabindex</td>
+                <td>Defines the tabbing order of an element when navigating via keyboard.</td>
+                <td><code>&lt;button tabindex="1"&gt;First&lt;/button&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">contenteditable</td>
+                <td>Specifies whether the user can edit the content inside the element.</td>
+                <td><code>&lt;div contenteditable="true"&gt;Edit me&lt;/div&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">draggable</td>
+                <td>Specifies whether an element is draggable.</td>
+                <td><code>&lt;img src="pic.jpg" draggable="true"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">data-*</td>
+                <td>Stores custom private data for use by JavaScript.</td>
+                <td><code>&lt;li data-user-id="42"&gt;Alice&lt;/li&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">accesskey</td>
+                <td>Sets a keyboard shortcut key to activate or focus an element.</td>
+                <td><code>&lt;a href="#home" accesskey="h"&gt;Home&lt;/a&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">spellcheck</td>
+                <td>Specifies whether the element should have its spelling and grammar checked.</td>
+                <td><code>&lt;textarea spellcheck="true"&gt;&lt;/textarea&gt;</code></td>
+            </tr>
+
+            <!-- Link, Image & Media Attributes -->
+            <tr class="category-row"><td colspan="3">Links, Images &amp; Media Attributes</td></tr>
+            <tr>
+                <td class="attr-name">href</td>
+                <td>Specifies the URL destination for a hyperlink or stylesheet.</td>
+                <td><code>&lt;a href="https://example.com"&gt;Visit&lt;/a&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">target</td>
+                <td>Specifies where to open the linked document (e.g., <code>_blank</code> for a new tab).</td>
+                <td><code>&lt;a href="url" target="_blank"&gt;New Tab&lt;/a&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">rel</td>
+                <td>Defines the relationship between the current document and the linked resource.</td>
+                <td><code>&lt;a href="url" rel="noopener noreferrer"&gt;Link&lt;/a&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">download</td>
+                <td>Instructs the browser to download the target URL instead of navigating to it.</td>
+                <td><code>&lt;a href="file.pdf" download&gt;Download PDF&lt;/a&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">src</td>
+                <td>Specifies the path/URL of an external resource (image, script, video, audio, iframe).</td>
+                <td><code>&lt;img src="photo.jpg"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">alt</td>
+                <td>Provides alternative text if an image cannot be displayed (essential for accessibility).</td>
+                <td><code>&lt;img src="dog.jpg" alt="A golden retriever"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">width / height</td>
+                <td>Specifies the width and height of media elements or tables in pixels.</td>
+                <td><code>&lt;img src="logo.png" width="120" height="60"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">controls</td>
+                <td>Adds playback controls (play, pause, volume) to audio or video elements.</td>
+                <td><code>&lt;video src="clip.mp4" controls&gt;&lt;/video&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">autoplay</td>
+                <td>Automatically starts playing audio or video as soon as it is ready.</td>
+                <td><code>&lt;video src="clip.mp4" autoplay muted&gt;&lt;/video&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">loop</td>
+                <td>Makes audio or video start over again every time it finishes.</td>
+                <td><code>&lt;audio src="song.mp3" loop controls&gt;&lt;/audio&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">muted</td>
+                <td>Mutes the audio output of a video or audio element by default.</td>
+                <td><code>&lt;video src="clip.mp4" muted controls&gt;&lt;/video&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">poster</td>
+                <td>Specifies an image to be shown while a video is downloading or before play is pressed.</td>
+                <td><code>&lt;video src="clip.mp4" poster="thumb.jpg"&gt;&lt;/video&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">loading</td>
+                <td>Defers loading of off-screen images or iframes (e.g., <code>lazy</code>).</td>
+                <td><code>&lt;img src="big.jpg" loading="lazy" alt="Photo"&gt;</code></td>
+            </tr>
+
+            <!-- Form & Input Attributes -->
+            <tr class="category-row"><td colspan="3">Form &amp; Input Attributes</td></tr>
+            <tr>
+                <td class="attr-name">action</td>
+                <td>Specifies the URL where form data is sent when submitted.</td>
+                <td><code>&lt;form action="/submit"&gt;...&lt;/form&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">method</td>
+                <td>Specifies the HTTP method used when submitting a form (<code>GET</code> or <code>POST</code>).</td>
+                <td><code>&lt;form action="/login" method="POST"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">type</td>
+                <td>Defines the type of input control (e.g., <code>text</code>, <code>password</code>, <code>checkbox</code>, <code>email</code>).</td>
+                <td><code>&lt;input type="email"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">name</td>
+                <td>Assigns a name to a form control so its data is identified upon submission.</td>
+                <td><code>&lt;input type="text" name="username"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">value</td>
+                <td>Sets the initial or submitted value of an input or button.</td>
+                <td><code>&lt;input type="text" value="John"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">placeholder</td>
+                <td>Displays a short hint inside an empty input field describing the expected value.</td>
+                <td><code>&lt;input type="text" placeholder="Enter name"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">required</td>
+                <td>Makes an input field mandatory before the form can be submitted.</td>
+                <td><code>&lt;input type="email" required&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">disabled</td>
+                <td>Disables an element so the user cannot interact with it or submit its value.</td>
+                <td><code>&lt;button disabled&gt;Submit&lt;/button&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">readonly</td>
+                <td>Prevents the user from modifying the value, though it is still submitted.</td>
+                <td><code>&lt;input type="text" value="Fixed" readonly&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">checked</td>
+                <td>Pre-selects a checkbox or radio button when the page loads.</td>
+                <td><code>&lt;input type="checkbox" checked&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">selected</td>
+                <td>Pre-selects an option inside a dropdown menu (<code>&lt;select&gt;</code>).</td>
+                <td><code>&lt;option value="np" selected&gt;Nepal&lt;/option&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">min / max</td>
+                <td>Sets the minimum and maximum allowed values for numeric or date inputs.</td>
+                <td><code>&lt;input type="number" min="1" max="10"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">maxlength / minlength</td>
+                <td>Restricts the maximum or minimum number of characters allowed in an input.</td>
+                <td><code>&lt;input type="text" maxlength="20"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">pattern</td>
+                <td>Specifies a regular expression that the input's value is checked against.</td>
+                <td><code>&lt;input type="text" pattern="[A-Za-z]{3}"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">for</td>
+                <td>Binds a <code>&lt;label&gt;</code> to a specific form element via its <code>id</code>.</td>
+                <td><code>&lt;label for="email"&gt;Email:&lt;/label&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">autocomplete</td>
+                <td>Enables or disables browser autofill suggestions for a form or input.</td>
+                <td><code>&lt;input type="text" autocomplete="off"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">autofocus</td>
+                <td>Automatically focuses the input element when the page loads.</td>
+                <td><code>&lt;input type="search" autofocus&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">multiple</td>
+                <td>Allows the user to enter or select multiple values (e.g., files or emails).</td>
+                <td><code>&lt;input type="file" multiple&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">rows / cols</td>
+                <td>Sets the visible height (rows) and width (columns) of a <code>&lt;textarea&gt;</code>.</td>
+                <td><code>&lt;textarea rows="4" cols="40"&gt;&lt;/textarea&gt;</code></td>
+            </tr>
+
+            <!-- Table Attributes -->
+            <tr class="category-row"><td colspan="3">Table Attributes</td></tr>
+            <tr>
+                <td class="attr-name">colspan</td>
+                <td>Specifies the number of columns a table cell should span across.</td>
+                <td><code>&lt;td colspan="2"&gt;Merged&lt;/td&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">rowspan</td>
+                <td>Specifies the number of rows a table cell should span vertically.</td>
+                <td><code>&lt;td rowspan="3"&gt;Tall Cell&lt;/td&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">scope</td>
+                <td>Identifies whether a header cell (<code>&lt;th&gt;</code>) is a header for a column or row.</td>
+                <td><code>&lt;th scope="col"&gt;Name&lt;/th&gt;</code></td>
+            </tr>
+
+            <!-- Script & Meta Attributes -->
+            <tr class="category-row"><td colspan="3">Script &amp; Metadata Attributes</td></tr>
+            <tr>
+                <td class="attr-name">charset</td>
+                <td>Declares the character encoding for the HTML document.</td>
+                <td><code>&lt;meta charset="UTF-8"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">content</td>
+                <td>Gives the value associated with a <code>&lt;meta&gt;</code> tag's name or http-equiv.</td>
+                <td><code>&lt;meta name="description" content="Guide"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">defer</td>
+                <td>Downloads a script in the background and executes it after the HTML finishes parsing.</td>
+                <td><code>&lt;script src="app.js" defer&gt;&lt;/script&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">async</td>
+                <td>Downloads a script in parallel and executes it as soon as it is ready.</td>
+                <td><code>&lt;script src="analytics.js" async&gt;&lt;/script&gt;</code></td>
+            </tr>
+
+            <!-- Common Event Attributes -->
+            <tr class="category-row"><td colspan="3">Common Event Attributes (JavaScript Triggers)</td></tr>
+            <tr>
+                <td class="attr-name">onclick</td>
+                <td>Fires when the user clicks on the element.</td>
+                <td><code>&lt;button onclick="alert('Hi')"&gt;Click&lt;/button&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">onchange</td>
+                <td>Fires when the value of an input or select element changes.</td>
+                <td><code>&lt;input type="text" onchange="save()"&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">onsubmit</td>
+                <td>Fires when a form is submitted.</td>
+                <td><code>&lt;form onsubmit="validate()"&gt;...&lt;/form&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">onmouseover</td>
+                <td>Fires when the mouse pointer moves over an element.</td>
+                <td><code>&lt;div onmouseover="highlight()"&gt;Hover&lt;/div&gt;</code></td>
+            </tr>
+            <tr>
+                <td class="attr-name">onload</td>
+                <td>Fires after an object (like the page or an image) has finished loading.</td>
+                <td><code>&lt;body onload="init()"&gt;</code></td>
+            </tr>
+        </tbody>
+    </table>
+
+=======
 <h1>CSS Attributes Showcase</h1>
 <table>
   <thead><tr><th>#</th><th>Attribute Name</th><th>Function</th><th>Example</th></tr></thead>
@@ -37,5 +402,6 @@
     <!-- rows 3-11, 14-31 follow the same pattern -->
   </tbody>
 </table>
+>>>>>>> c647701ab5cf1c4a83f47bd0aa36521607455900
 </body>
 </html>
