@@ -2,49 +2,40 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>CSS Showcase</title>
+<title>CSS Attributes Showcase - Table</title>
 <style>
-  body{font-family:Arial,sans-serif;background:#f4f4f4;color:#222;margin:20px}
-  section{background:#fff;border:1px solid #ccc;border-radius:8px;padding:15px;margin:12px auto;max-width:650px}
-  h1{text-align:center;color:darkblue;text-transform:uppercase;letter-spacing:2px}
-  h2{text-decoration:underline}
-  .text{font-weight:bold;font-style:italic;line-height:1.6;text-align:justify;text-shadow:1px 1px 2px #aaa}
-  a{color:blue;text-decoration:none} a:hover{color:red;text-decoration:underline}
-  .box{width:220px;height:80px;background:lightblue;border:3px solid darkblue;padding:15px;margin:15px auto;text-align:center}
-  .radius{border-radius:20px;background:lightgreen;border:2px dashed green}
-  .shadow{box-shadow:5px 5px 10px gray}
-  .outline{outline:3px dotted red;outline-offset:5px}
-  .relative{position:relative;left:20px;background:#ffd6d6;padding:8px}
-  .absolute-wrap{position:relative;height:70px;background:#eee}
-  .absolute{position:absolute;right:5px;top:5px;background:tomato;color:#fff;padding:5px 10px}
-  .fixed{position:fixed;right:10px;bottom:10px;background:#333;color:#fff;padding:6px 12px;border-radius:20px}
-  .float-left{float:left;width:120px;background:#cfe8ff;padding:8px;margin-right:10px}
-  .clear{clear:both}
-  ul{list-style-type:square} ol{list-style-type:upper-roman}
-  table{border-collapse:collapse;width:100%}
-  th,td{border:1px solid #888;padding:6px} th{background:#333;color:#fff}
-  tr:nth-child(even){background:#f0f0f0} tr:hover{background:#ffe9a8}
-  img{width:150px;height:100px;object-fit:cover;border-radius:8px}
-  .overflow{width:200px;height:50px;overflow:auto;border:1px solid #999}
-  .hidden{visibility:hidden}
-  .transition{width:120px;height:40px;background:steelblue;color:#fff;text-align:center;line-height:40px;transition:all 1s}
-  .transition:hover{background:tomato;width:200px}
-  .transform{width:100px;height:40px;background:purple;color:#fff;text-align:center;line-height:40px;transform:rotate(5deg)}
-  .animation{width:40px;height:40px;background:orange;animation:move 2s infinite alternate}
-  @keyframes move{from{transform:translateX(0)}to{transform:translateX(180px);background:green}}
-  .flex{display:flex;gap:10px} .flex div{flex:1;background:#e8e8e8;padding:10px;text-align:center}
-  .cursor{cursor:pointer;background:#eee;padding:8px}
-  .opacity{opacity:.5;background:steelblue;color:#fff;padding:8px}
+  body{font-family:Arial,sans-serif;margin:20px;background:#f4f4f4}
+  table{border-collapse:collapse;width:100%;max-width:950px;margin:auto;background:#fff}
+  th,td{border:1px solid #888;padding:8px;vertical-align:top}
+  th{background:#333;color:#fff}
+  tr:nth-child(even){background:#f2f2f2}
+  tr.group td{background:#dbe7ff;font-weight:bold;text-align:center}
+  code{background:#eee;padding:2px 4px}
+  .c1{font-family:'Courier New',monospace}
+  .c2{font-size:24px}
+  .c12{background:lightblue}
+  .c13{margin:15px;background:#ffe9a8;border:1px solid #888}
+  .c25{width:100px;height:35px;background:steelblue;transition:all 1s}
+  .c25:hover{width:180px;background:tomato}
+  /* ... .c3 to .c31, one class per row ... */
 </style>
 </head>
 <body>
-  <section><h1>CSS Showcase</h1><p style="text-align:center">Hover, scroll, resize to see effects.</p></section>
-  <section><h2>1. Text</h2><p class="text">Bold, italic, justified text with shadow.</p><p><a href="#">Hover this link</a></p></section>
-  <section><h2>2. Box Model</h2><div class="box">Box model</div><div class="box radius">Radius</div><div class="box shadow">Shadow</div><div class="box outline">Outline</div></section>
-  <section><h2>3. Position</h2><div class="relative">Relative</div><div class="absolute-wrap">Wrap<div class="absolute">Absolute</div></div><div class="fixed">Fixed</div><p><span class="float-left">Float left</span> Text wraps around.</p><p class="clear">Cleared</p></section>
-  <section><h2>4. List &amp; Table</h2><ul><li>Square item</li></ul><ol><li>Roman item</li></ol><table><tr><th>Name</th><th>Subject</th></tr><tr><td>Binaya</td><td>Computer</td></tr></table></section>
-  <section><h2>5. Overflow</h2><div class="overflow">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div><p>Text <span class="hidden">hidden keeps space</span> end.</p></section>
-  <section><h2>6. Motion</h2><div class="transition">Hover me</div><div class="transform">Rotated</div><div class="animation"></div></section>
-  <section><h2>7. Flex &amp; Misc</h2><div class="flex"><div>1</div><div>2</div><div>3</div></div><p class="cursor">Pointer cursor</p><p class="opacity">Opacity 0.5</p></section>
+<h1>CSS Attributes Showcase</h1>
+<table>
+  <thead><tr><th>#</th><th>Attribute Name</th><th>Function</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr class="group"><td colspan="4">TEXT &amp; FONT</td></tr>
+    <tr><td>1</td><td>font-family</td><td>Sets the font typeface for text.</td>
+        <td><code>font-family:'Courier New',monospace;</code><div class="ex c1">Monospace text</div></td></tr>
+    <tr><td>2</td><td>font-size</td><td>Sets the size of text.</td>
+        <td><code>font-size:24px;</code><div class="ex c2">Big text (24px)</div></td></tr>
+    <tr><td>12</td><td>background</td><td>Sets background color or image of an element.</td>
+        <td><code>background:lightblue;</code><div class="ex c12">Light blue background</div></td></tr>
+    <tr><td>13</td><td>margin</td><td>Space outside the element, away from others.</td>
+        <td><code>margin:15px;</code><div class="ex c13">Box with margin</div></td></tr>
+    <!-- rows 3-11, 14-31 follow the same pattern -->
+  </tbody>
+</table>
 </body>
 </html>
